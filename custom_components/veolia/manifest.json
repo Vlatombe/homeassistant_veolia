@@ -18,7 +18,7 @@
   ],
   "quality_scale": "platinum",
   "requirements": [
-    "veolia-api-foxace==2.8.0"
+    "veolia-api-foxace @ git+https://github.com/Vlatombe/veolia-api@57c7c4907e23799ba15af94480b9c80fd06e4c88"
   ],
   "version": "4.5.0"
 }
